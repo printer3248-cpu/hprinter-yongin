@@ -1,6 +1,33 @@
 User-agent: *
 Allow: /
 
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Yeti
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
 Sitemap: https://yongin.hprinter.co.kr/sitemap.xml
 
 #DaumWebMasterTool:df0fb933df49ecd37513e611aa92d24d600858a9fecdff8baa3631187c9659e0:ubzIveTGtsxhBV8rQHuYmA==
